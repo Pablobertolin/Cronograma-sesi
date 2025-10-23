@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cronograma de Fila – Refeitório</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+    }
+
+    .slide {
+        background-color: #1b1b1b;
+        color: #f0f0f0;
+        max-width: 900px;
+        padding: 30px;
+        border-radius: 10px;
+        margin: 20px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+        text-align: center;
+        color: #ff4d4d;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        color: #ffa500;
+        margin-bottom: 10px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+
+    table, th, td {
+        border: 1px solid #fff;
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: center;
+    }
+
+    th {
+        background-color: #333;
+    }
+
+    ul {
+        margin: 0;
+        padding-left: 20px;
+    }
+
+    li {
+        margin-bottom: 12px;
+    }
+
+    .benefits li::before {
+        content: "✔️";
+        margin-right: 8px;
+        color: #00ff00;
+    }
+
+    .benefits li strong {
+        color: #ffa500;
+    }
+
+    .benefits li p {
+        margin: 5px 0 0 20px;
+        font-size: 0.95rem;
+        color: #ddd;
+    }
+</style>
+</head>
+<body>
+<div class="slide">
+    <h1>Cronograma da Fila do Refeitório</h1>
+
+    <h2>📅 Tabela de Rotação Semanal</h2>
+    <table>
+        <tr>
+            <th>Semana</th>
+            <th>Dia</th>
+            <th>Ordem da Fila</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Segunda</td>
+            <td>Mulheres 2A → Homens 2A → Mulheres 2B → Homens 2B</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Quinta</td>
+            <td>Homens 2A → Mulheres 2B → Homens 2B → Mulheres 2A</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Segunda</td>
+            <td>Mulheres 2B → Homens 2B → Mulheres 2A → Homens 2A</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Quinta</td>
+            <td>Homens 2B → Mulheres 2A → Homens 2A → Mulheres 2B</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Segunda</td>
+            <td>Mulheres 2A → Homens 2A → Mulheres 2B → Homens 2B</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Quinta</td>
+            <td>Homens 2A → Mulheres 2B → Homens 2B → Mulheres 2A</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Segunda</td>
+            <td>Mulheres 2B → Homens 2B → Mulheres 2A → Homens 2A</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Quinta</td>
+            <td>Homens 2B → Mulheres 2A → Homens 2A → Mulheres 2B</td>
+        </tr>
+    </table>
+
+    <h2>✅ Benefícios Detalhados da Organização</h2>
+    <ul class="benefits">
+        <li>
+            <strong>Evita Confusão e Aglomeração:</strong>
+            <p>Os alunos sabem exatamente quando entrar na fila, reduzindo empurra-empurra e filas desordenadas, garantindo um fluxo de entrada mais rápido.</p>
+        </li>
+        <li>
+            <strong>Garante Justiça e Igualdade:</strong>
+            <p>Cada grupo tem chance de começar e terminar a fila, evitando que sempre fiquem em desvantagem, promovendo equidade entre todos os alunos.</p>
+        </li>
+        <li>
+            <strong>Facilita a Supervisão:</strong>
+            <p>Professores e funcionários conseguem monitorar a fila facilmente, identificando rapidamente quem deve entrar em cada momento.</p>
+        </li>
+        <li>
+            <strong>Melhora a Disciplina:</strong>
+            <p>Os alunos aprendem a respeitar a ordem, desenvolver paciência e cooperar com os colegas durante o horário do almoço.</p>
+        </li>
+        <li>
+            <strong>Otimiza o Tempo:</strong>
+            <p>Com horários definidos e fila organizada, todos conseguem pegar o almoço mais rapidamente, reduzindo congestionamento.</p>
+        </li>
+        <li>
+            <strong>Promove Convivência Harmoniosa:</strong>
+            <p>Alternar grupos e gêneros na fila permite interação equilibrada entre os alunos e evita conflitos, mantendo um ambiente mais saudável.</p>
+        </li>
+    </ul>
+</div>
+</body>
+</html>
